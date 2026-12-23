@@ -25,19 +25,6 @@ A structured repository containing the five unit-wise laboratory practicals for 
 
 ---
 
-## Table of Contents
-
-- [Repository Structure](#repository-structure)
-- [Practical Descriptions & Implementation Details](#practical-descriptions--implementation-details)
-- [Live Demo Links (GitHub Pages)](#live-demo-links-github-pages)
-- [Pending Improvements & Verification Checklist](#pending-improvements--verification-checklist)
-- [How to Run Locally](#how-to-run-locally)
-- [GitHub Pages Deployment Guide](#github-pages-deployment-guide)
-- [Browser Compatibility & Troubleshooting](#browser-compatibility--troubleshooting)
-- [License & Academic Use](#license--academic-use)
-
----
-
 ## Repository Structure
 
 ```text
